@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "sakuracloud-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "accessToken",
+        "valueType": "secret",
+        "labelKey": "plugin.sakuracloud-dns.access.accessToken",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "accessTokenSecret",
+        "valueType": "secret",
+        "labelKey": "plugin.sakuracloud-dns.access.accessTokenSecret",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

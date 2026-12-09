@@ -1,0 +1,7 @@
+{
+  "plugin.sakuracloud-dns.name": "Sakura Cloud",
+  "plugin.sakuracloud-dns.description": "ACME DNS-01 via Sakura Cloud.",
+  "plugin.sakuracloud-dns.access.accessToken": "Access token",
+  "plugin.sakuracloud-dns.access.accessTokenSecret": "Access token secret",
+  "plugin.sakuracloud-dns.config.httpTimeout": "API request timeout in seconds"
+}

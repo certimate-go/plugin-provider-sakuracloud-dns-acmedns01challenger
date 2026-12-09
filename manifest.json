@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "sakuracloud-dns",
+  "access_provider_type": "sakuracloud-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "sakuracloud-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.sakuracloud-dns.name",
+  "description": "ACME DNS-01 via Sakura Cloud."
+}

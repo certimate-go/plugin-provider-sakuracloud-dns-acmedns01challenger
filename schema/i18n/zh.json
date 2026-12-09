@@ -1,0 +1,7 @@
+{
+  "plugin.sakuracloud-dns.name": "Sakura Cloud",
+  "plugin.sakuracloud-dns.description": "通过 Sakura Cloud 完成 ACME DNS-01 验证。",
+  "plugin.sakuracloud-dns.access.accessToken": "访问 令牌",
+  "plugin.sakuracloud-dns.access.accessTokenSecret": "访问 令牌 密钥",
+  "plugin.sakuracloud-dns.config.httpTimeout": "HTTP 超时"
+}
